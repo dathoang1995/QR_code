@@ -1,0 +1,61 @@
+@import url("https://fonts.googleapis.com/css2?family=Outfit&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Outfit:wght@700&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Outfit:wght@200&display=swap");
+
+.attribution {
+        font-size: 11px;
+        text-align: center;
+}
+.attribution a {
+        color: hsl(228, 45%, 44%);
+}
+
+* {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+}
+
+:root {
+        --clr-primary: hsl(212, 45%, 89%);
+        --clr-secondary: hsl(216, 15%, 48%);
+        --clr-accent: hsl(218, 44%, 22%);
+        --clr-white: hsl(0, 0%, 100%);
+        --font-family: "Outfit", sans-serif;
+        --line-height: 1.5;
+}
+body {
+        font: var(--font-family);
+}
+
+.container {
+        background-color: var(--clr-primary);
+        height: 100vh;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+}
+.card {
+        background-color: var(--clr-white);
+        height: 500px;
+        width: 325px;
+        text-align: center;
+        border-radius: 25px;
+}
+
+img {
+        width: 290px;
+        height: 290px;
+        border-radius: 15px;
+        margin: 15px;
+}
+
+.title {
+        margin: 15px;
+        font-weight: var();
+}
+
+.des {
+        font-size: 1.2rem;
+        color: var(--clr-secondary);
+}
